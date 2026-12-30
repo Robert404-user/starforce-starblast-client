@@ -27,6 +27,12 @@
 
 **First flight tip** — Try **Radar & camera → Centered** and **Effects → Quiet background** together. Tap <kbd>Shift</kbd> again to close the menu.
 
+## Before you play
+
+The layout chooser shows a timed Discord invitation. A code shared on Discord unlocks the switch to hide promotions. In Desktop mode, eligible Commander Pass players may see a one-time change to their badge, finish, laser and color. You can change them in the game.
+
+Optional usage statistics are off by default. You can enable or disable them in **Shift → Performance**. See [Privacy](https://starforce-5hn.pages.dev/#privacy) for what gets sent.
+
 ## Fair play
 
 StarForce is designed for fair play. You steer, aim and fire your ship. It has no aimbot or automatic firing. Optional features include enemy aim lines, a wider field of view and automatic respawn. Check your server or tournament rules before using them.

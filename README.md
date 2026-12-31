@@ -35,7 +35,7 @@ The full client requires a Cloudflare check once per browser for this version. B
 
 The layout chooser shows a timed Discord invitation. A code shared on Discord unlocks the switch to hide promotions. In Desktop mode, eligible Commander Pass players may see a one-time change to their badge, finish, laser and color. You can change them in the game.
 
-Optional usage statistics are off by default. You can enable or disable them in **Shift → Performance**. See [Privacy](https://starforce-5hn.pages.dev/#privacy) for what gets sent.
+**Usage sharing is on by default.** StarForce counts installs and daily active flight time. An existing opt-out stays off. Turn off **Share usage statistics** in basic settings or **Shift → Performance**. See [Privacy](https://starforce-5hn.pages.dev/#privacy) for what gets sent.
 
 ## Fair play
 

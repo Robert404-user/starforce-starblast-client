@@ -23,11 +23,13 @@
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/). In Chrome, enable **Allow User Scripts** for the extension.
 2. Open [starforce.user.js](https://starforce-5hn.pages.dev/download/starforce.user.js) and choose **Install** or **Update**. Keep just one copy enabled.
-3. Open or reload [Starblast.io](https://starblast.io/), tap <kbd>Shift</kbd> and choose **Set up defaults**. Complete the Cloudflare browser check once per version. You don't need to enter any game credentials.
+3. Open or reload [Starblast.io](https://starblast.io/) and choose a layout. Select **Verify with Cloudflare** and finish the check in the new tab. Your full settings menu and saved preferences will load automatically. You can play in basic mode and press <kbd>Shift</kbd> to finish setup later.
 
 **First flight tip** — Try **Radar & camera → Centered** and **Effects → Quiet background** together. Tap <kbd>Shift</kbd> again to close the menu.
 
 ## Before you play
+
+The full client requires a Cloudflare check once per browser for this version. Basic mode keeps zoom, FPS and privacy controls available. No game key or password is required for verification. If the check provides a code, choose **Enter code** in the StarForce setup panel.
 
 The layout chooser shows a timed Discord invitation. A code shared on Discord unlocks the switch to hide promotions. In Desktop mode, eligible Commander Pass players may see a one-time change to their badge, finish, laser and color. You can change them in the game.
 

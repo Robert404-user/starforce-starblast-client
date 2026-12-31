@@ -21,6 +21,8 @@
 
 ## Get started
 
+**Already on an older loader?** [Update StarForce once](https://starforce-5hn.pages.dev/install#upgrade) if Tampermonkey has not already installed loader 2.8.19 or later. Keep your browser profile and saved settings. Future client releases load automatically when you open Starblast. You can finish a match on the version you started with.
+
 1. Install [Tampermonkey](https://www.tampermonkey.net/). In Chrome, enable **Allow User Scripts** for the extension.
 2. Open [starforce.user.js](https://starforce-5hn.pages.dev/download/starforce.user.js) and choose **Install** or **Update**. Keep just one copy enabled.
 3. Open or reload [Starblast.io](https://starblast.io/) and choose a layout. Select **Verify with Cloudflare** and finish the check in the new tab. Your full settings menu and saved preferences will load automatically. You can play in basic mode and press <kbd>Shift</kbd> to finish setup later.
@@ -41,7 +43,7 @@ StarForce is designed for fair play. You steer, aim and fire your ship. It has n
 
 ## What's in this repository?
 
-This is the public [loader](starforce.user.js) and [update metadata](starforce.meta.js) for StarForce. Tampermonkey fetches the versioned client from the StarForce download site and checks its SHA-256 hash against the one in the loader. Updates come from the same site.
+The [loader](starforce.user.js) and [update metadata](starforce.meta.js) have their own version number. At launch the loader reads the [selected client version](current.json) from GitHub and loads that client from Cloudflare. The browser checks the release automatically. If GitHub is unavailable, the launcher can use a copy of the selection on Cloudflare. Both services receive standard network details such as your IP address. No game credentials go to either service.
 
 [Current checksums](https://starforce-5hn.pages.dev/release.json) · [Troubleshooting](https://starforce-5hn.pages.dev/install#troubleshooting) · [Privacy](https://starforce-5hn.pages.dev/#privacy)
 

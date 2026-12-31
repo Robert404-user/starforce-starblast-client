@@ -1,15 +1,15 @@
 // ==UserScript==
 // @name         Starforce Client
 // @namespace    starforce.atlas
-// @version      2.8.18
+// @version      2.8.19
 // @author       Robert
-// @description  Made by Robert. Discord · lacunely. Desktop and Web menus, flight display, camera, radar and ship tags. Tap Shift for settings.
+// @description  StarForce for Starblast.io by Robert. Automatically loads the latest signed client at launch. Press Shift for settings.
 // @copyright    2026 Robert. All rights reserved.
 // @license      All rights reserved
 // @antifeature  tracking Optional install count and active playtime. Off by default under Performance.
 // @antifeature  membership A Discord code unlocks the switch to hide community promotions.
 // @icon         https://starforce-5hn.pages.dev/orbit.svg
-// @require      https://starforce-5hn.pages.dev/download/client/2.8.18-f27ae87e4c8488d0.js#sha256=f27ae87e4c8488d03c5162edb48d3408febf292b7788b1e727d1e2cc9e45ff29
+// @require      https://starforce-5hn.pages.dev/download/verify/v1-9270eee5730d6795.js#sha256=9270eee5730d6795e6323e130d546271e54860cc9d13848984a02aa0b3f0eb46
 // @match        https://starblast.io/*
 // @run-at       document-start
 // @sandbox      raw

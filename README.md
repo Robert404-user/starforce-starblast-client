@@ -11,7 +11,8 @@
 | Feature | What you can do |
 | --- | --- |
 | **Custom HUD** | Resize the minimap, scoreboard, status bars and upgrade buttons independently. |
-| **Radar & camera** | Press <kbd>E</kbd> in flight to cycle between centered, fixed and original map views. Adjust wheel zoom and field of view. |
+| **Radar & camera** | Choose Centered, Fixed world or Original in Radar & camera. Adjust wheel zoom and field of view. |
+| **Emote chat** | Press <kbd>C</kbd> to open chat. In the verified client, use <kbd>E</kbd> for Love, <kbd>D</kbd> for Skill Issue, <kbd>V</kbd> for Discord, <kbd>J</kbd> for Me and <kbd>I</kbd> for You. Other players need compatible emotes. |
 | **Ship styles & tags** | Try Neon Grid or Ember, add colored outlines and choose which stats appear beside your ship. |
 | **Team colors** | Pick distinct colors for allies and opponents so ships, bases and markers are easier to tell apart. |
 | **Effects** | Quiet the background, reduce camera shake and turn off particles or explosion lights. |

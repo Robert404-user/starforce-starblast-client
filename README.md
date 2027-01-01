@@ -13,7 +13,9 @@
 | **Custom HUD** | Resize the minimap, scoreboard, status bars and upgrade buttons independently. |
 | **Radar & camera** | Choose Centered, Fixed world or Original in Radar & camera. Adjust wheel zoom and field of view. |
 | **Keybinds** | Open Settings → Keybinds to search for an action, press a new key, swap conflicts or undo a change. <kbd>Insert</kbd> always opens settings. |
-| **Emote chat** | By default, press <kbd>C</kbd> to open chat. In the verified client, use <kbd>E</kbd> for Love, <kbd>D</kbd> for Skill Issue, <kbd>V</kbd> for Discord, <kbd>J</kbd> for Me and <kbd>I</kbd> for You. Other players need compatible emotes. |
+| **Emote chat** | Press <kbd>C</kbd> for all 24 emotes in Team and Survival. Press <kbd>E</kbd> for Love. <kbd>V</kbd> sends Discord directly in flight. □ marks icons that may appear blank without StarForce. After five emotes, the next key starts a fresh message. |
+| **Default keys** | <kbd>R</kbd> toggles radar. <kbd>,</kbd> drops crystals. In chat, use <kbd>-</kbd> for Attack, <kbd>;</kbd> for Skill Issue, <kbd>.</kbd> for Wait, <kbd>/</kbd> for Base and <kbd>]</kbd> for Defend. |
+| **Respawn** | Auto respawn waits for the game to enable the button. Last-second respawn acts with five seconds left. |
 | **Ship styles & tags** | Try Neon Grid or Ember, add colored outlines and choose which stats appear beside your ship. |
 | **Team colors** | Pick distinct colors for allies and opponents so ships, bases and markers are easier to tell apart. |
 | **Effects** | Quiet the background, reduce camera shake and turn off particles or explosion lights. |
